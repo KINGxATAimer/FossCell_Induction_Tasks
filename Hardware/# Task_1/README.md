@@ -9,7 +9,8 @@
 ###### P = k(V^2)
 ###### Power Gain: 10*[log(Pout/Pin)]                                                                                                                             ###### Power Gain = 10 * [log((Vout/Vin)^2)] = 20 * log(0.707) = -3.01 db                                                  
 
+## Screenshot:
+<img width="1920" height="1069" alt="Task 1 1" src="https://github.com/user-attachments/assets/6044ac47-c06b-477c-833b-21e13b27d8d1" />
 
-<img width="1920" height="1069" alt="Task 1 2" src="https://github.com/user-attachments/assets/d108edca-d37a-4070-85cc-91e6517059a0" />
 
 
