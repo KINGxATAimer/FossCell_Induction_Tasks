@@ -8,13 +8,14 @@
 ##### Power consumed by resistive element = ((Voltage)^2) / Resistance  
 ##### P = k(V^2)
 ##### Power Gain: 10*[log(Pout/Pin)]                                                                                                                             
-##### Power Gain = 10 * [log((Vout/Vin)^2)] = 20 * log(0.707) = -3.01 db                                                  
+##### Power Gain = 10 * [log((Vout/Vin)^2)] = 20 * log(0.707) = -3.010 db                                                  
 
 ## Screenshot:
 <img width="1920" height="1069" alt="Task 1 1" src="https://github.com/user-attachments/assets/6044ac47-c06b-477c-833b-21e13b27d8d1" />
 <img width="1920" height="1069" alt="Task 1 2" src="https://github.com/user-attachments/assets/919b518c-027c-4c28-ba03-1e7b57481bbf" />
 
-##### f = 992.3 Hz at -3.000db
-##### f = 1000 Hz at -3.033db
+##### f = 992.3 Hz at -3.000 db
+##### f = 1000 Hz at -3.033 db
 
+##### f = 994.72 Hz at -3.010 dB
 
