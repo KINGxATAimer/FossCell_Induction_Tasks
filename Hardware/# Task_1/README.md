@@ -4,11 +4,12 @@
 ##### The cutoff frequency of an RC low-pass filter is:                            
 ##### f = 1/(2πRC)                                                                  
 ##### f = 1/(2π*(1600)*(10)^(-9)) = 994.72 Hz                                                  
-##### Vout = 0.707 * Vin                                                                  
-##### Power consumed by resistive element = ((Voltage)^2) / Resistance  
-##### P = k(V^2)
-##### Power Gain: 10*[log(Pout/Pin)]                                                                                                                             
-##### Power Gain = 10 * [log((Vout/Vin)^2)] = 20 * log(0.707) = -3.010 db                                                  
+
+###### Vout = 0.707 * Vin                                                                  
+###### Power consumed by resistive element = ((Voltage)^2) / Resistance  
+###### P = k(V^2)
+###### Power Gain: 10*[log(Pout/Pin)]                                                                                                                             
+###### Power Gain = 10 * [log((Vout/Vin)^2)] = 20 * log(0.707) = -3.010 db                                                  
 
 ## Screenshot:
 <img width="1920" height="1069" alt="Task 1 1" src="https://github.com/user-attachments/assets/6044ac47-c06b-477c-833b-21e13b27d8d1" />
