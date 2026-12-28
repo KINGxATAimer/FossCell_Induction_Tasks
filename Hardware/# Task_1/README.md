@@ -1,6 +1,6 @@
 # Task 1: Audio low-pass filter
 ### Calculation:
-R = 1.6Kohm\(R=1600\,\Omega\), C = 1nF
+R = 1.6Kohm, C = 1nF \
 The cutoff frequency of an RC low-pass filter is:
 f = 1/(2πRC)
 f = 1/(2
