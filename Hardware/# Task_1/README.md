@@ -13,6 +13,7 @@
 ## Screenshot:
 <img width="1920" height="1069" alt="Task 1 1" src="https://github.com/user-attachments/assets/6044ac47-c06b-477c-833b-21e13b27d8d1" />
 
-##### f = 992.3 Hz at -3db
+##### f = 992.3 Hz at -3.000db
+##### f = 1000 Hz at -3.033db
 
 
