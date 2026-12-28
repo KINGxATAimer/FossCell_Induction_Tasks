@@ -1,11 +1,11 @@
 # Task 1: Audio low-pass filter
 ### Calculation:
 R = 1.6Kohm, C = 1nF \
-The cutoff frequency of an RC low-pass filter is: \
+The cutoff frequency of an RC low-pass filter is:                                \
 f = 1/(2πRC) \
-f = 1/(2π*(1600)*(10)^(-9)) \ 
-Vout = 0.707 * Vin \ 
-Power consumed by resistive element = ((Voltage)^2) / Resistance \
+f = 1/(2π*(1600)*(10)^(-9))                        
+Vout = 0.707 * Vin                                                                  \
+Power consumed by resistive element = ((Voltage)^2) / Resistance                     \
 Power Gain: 10*[log(Pout/Pin)] \
 P = k(V^2) \
 Power Gain = 10 * [log((Vout/Vin)^2)] \
