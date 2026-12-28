@@ -18,5 +18,6 @@
 ##### f = 992.300 Hz at -3.000 db
 ##### f = 1000.000 Hz at -3.033 db
 
-##### Therefore, f = 994.718 Hz at -3.010 dB
+##### Therefore,
+##### f = 994.718 Hz at -3.010 dB
 
