@@ -12,12 +12,12 @@
 ###### Power Gain = 10 * [log((Vout/Vin)^2)] = 20 * log(0.707) = -3.01 dB                                                  
 
 ## Screenshot:
-#### Qucs:
+### Qucs:
 <img width="1920" height="1069" alt="Task 1 0" src="https://github.com/user-attachments/assets/2743d97e-1604-4f0c-85b4-79f960216084" />
 
 ##### f = 1.000 kHz at -3.03 dB
 
-#### LTSpice:
+### LTSpice:
 <img width="1920" height="1069" alt="Task 1 1" src="https://github.com/user-attachments/assets/6044ac47-c06b-477c-833b-21e13b27d8d1" />
 <img width="1920" height="1069" alt="Task 1 2" src="https://github.com/user-attachments/assets/919b518c-027c-4c28-ba03-1e7b57481bbf" />
 
